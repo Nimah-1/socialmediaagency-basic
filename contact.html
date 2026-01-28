@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Contact Creative Social — get a consultation for social media, video editing, and web design.">
+  <title>Contact — Creative Social</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="canonical" href="https://www.creativesocial.example/contact.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact — Creative Social">
+  <meta property="og:description" content="Book a free consultation for social media, video editing, and web design.">
+  <meta property="og:image" content="assets/videos/placeholder.svg">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">Creative Social</a>
+    </div>
+  </header>
+
+  <main class="container contact-page">
+    <h1>Contact Us</h1>
+    <p>Book a free consultation or send your project details.</p>
+    <form id="contact-form" action="mailto:hello@creativesocial.example?subject=Website%20Inquiry" method="post" enctype="text/plain">
+      <label for="name">Name</label>
+      <input id="name" name="name" required>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+
+      <label for="phone">Phone</label>
+      <input id="phone" name="phone" type="tel">
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="6" required></textarea>
+
+      <div class="form-actions">
+        <button type="submit" class="btn primary">Send Message</button>
+        <a href="https://wa.me/XXXXXXXXXXX" class="btn ghost" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </form>
+
+    <section class="location">
+      <h2>Location</h2>
+      <p>We serve clients globally. Office based in Colombo.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year2"></span> Creative Social</div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
